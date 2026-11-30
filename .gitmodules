@@ -12,7 +12,7 @@
 	url = https://github.com/replit/unlambda-coffee.git
 [submodule "extern/apl"]
 	path = extern/apl
-	url = https://github.com/ngn/apl.git
+	url = https://codeberg.org/ngn/k
 [submodule "extern/biwascheme"]
 	path = extern/biwascheme
 	url = https://github.com/amasad/biwascheme.git
